@@ -1,0 +1,11 @@
+name: Overdrive
+version: '1.1'
+main: overdrive.Overdrive
+api-version: '26.1'
+commands:
+  core:
+    description: Core Crystals
+    usage: /core give <player> <core>
+permissions:
+  overdrive.admin:
+    default: op
